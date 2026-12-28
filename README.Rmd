@@ -19,6 +19,10 @@ knitr::opts_chunk$set(
 [![downloads](https://cranlogs.r-pkg.org/badges/grand-total/tidycensuskr)](https://cran.r-project.org/package=tidycensuskr)
 
 
+> Please cite this package with the following reference:
+> 
+> Shin, H., Park, S., & Song, I. (2026+). An R and Python toolkit for South Korean census data: tidycensuskr and pycensuskr. _Environment and Planning B: Urban Analytics and City Science_. https://doi.org/10.1177/23998083261518744
+
 
 # Who is the package for?
 The `tidycensuskr` package is designed for R users who want to work with South Korean census and administrative boundary data. It aims to provide an easy-to-use interface for population, housing, and socioeconomic statistics linked with geospatial boundaries.
