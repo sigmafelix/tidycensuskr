@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: tidycensuskr
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Hyesop
+    family-names: Shin
+    email: hyesop.shin@auckland.ac.nz
+    affiliation: University of Auckland
+    orcid: 'https://orcid.org/0000-0003-2637-7933'
+  - given-names: Sohyun
+    family-names: Park
+    email: spark230@gmu.edu
+    affiliation: George Mason University Korea
+    orcid: 'https://orcid.org/000-0002-1231-5662'
+  - given-names: Insang
+    family-names: Song
+    email: geoissong@gmail.com
+    affiliation: 'Seoul National University'
+    orcid: 'https://orcid.org/0000-0001-8732-3256'
+repository-code: 'https://github.com/sigmafelix/tidycensuskr'
+keywords:
+  - spatial data
+  - census
+  - South Korea
+license: MIT
